@@ -1,0 +1,18 @@
+Classification Report:
+              precision    recall  f1-score   support
+
+         Cat       0.94      0.96      0.95      1250
+         Dog       0.96      0.94      0.95      1250
+
+    accuracy                           0.95      2500
+   macro avg       0.95      0.95      0.95      2500
+weighted avg       0.95      0.95      0.95      2500
+
+Detailed Metrics:
+True Negatives (Cat as Cat): 1201
+False Positives (Cat as Dog): 49
+False Negatives (Dog as Cat): 81
+True Positives (Dog as Dog): 1169
+Precision: 0.960
+Recall: 0.935
+Test Accuracy: 94.80%
